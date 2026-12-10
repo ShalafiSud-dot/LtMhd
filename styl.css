@@ -91,3 +91,6 @@ summary .g b{flex:none;font-size:1.15rem;margin-left:auto;white-space:nowrap}
 #dial button{position:absolute;transform:translate(-50%,-50%);width:40px;height:40px;min-height:40px;padding:0;border:0;border-radius:50%;font-size:18px}
 #dial i{position:absolute;left:calc(50% - 2px);bottom:50%;width:4px;background:var(--gold);transform-origin:bottom center}
 #ok{width:100%;font-weight:800}
+
+/* Skryté pohledy musí zůstat skryté (jinak je zobrazí display:grid). */
+main[hidden]{display:none}
