@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MHD Litoměřice</title>
+<!-- Ikonka a nastavení pro přidání na plochu telefonu -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikony/ikona-192.png">
+<link rel="apple-touch-icon" href="ikony/ikona-180.png">
+<meta name="apple-mobile-web-app-title" content="MHD LTM">
+<meta name="theme-color" content="#00305e">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<div class="app">
+<header>
+<label>Odkud <button class="pickbtn" id="from"></button></label>
+<label>Kam <button class="pickbtn" id="to"></button></label>
+<div class="tm"><b>Čas</b><button id="time"></button><button id="nowbtn">Nyní</button></div>
+<button id="near">📍 Nejbližší zastávka</button>
+</header>
+<div id="warn">Prototyp: jen pracovní den, řády platné do 12. 12. 2026. Linka A bez zajížděk (stadion, Timo, Terezín…), bez přestupů.</div>
+<main id="list"></main>
+<main id="map" hidden></main>
+<main id="set" hidden><h2>Zobrazení</h2><div id="size"></div><h2>Nastavení zastávek</h2><input id="sq" placeholder="Hledat zastávku" aria-label="Hledat zastávku"><div id="sopts"></div></main>
+</div>
+<nav><button class="on" data-v="list">Tabule</button><button data-v="map">Mapa</button><button data-v="set" aria-label="Nastavení" title="Nastavení"></button></nav>
+<dialog id="dlg"><div class="top"><input id="q" placeholder="Hledat zastávku" aria-label="Hledat zastávku"><button id="close">Zavřít</button></div><div id="opts"></div></dialog>
+<dialog id="clk" aria-label="Výběr času"><div class="dig"><button id="mh"></button><b>:</b><button id="mmn"></button></div><p id="hint"></p><div id="dial"></div><div class="dig" id="step"><button data-d="-1">−1 min</button><button data-d="1">+1 min</button></div><button id="ok">Hotovo</button></dialog>
+<script src="data.js"></script>
+<script src="aplikace.js"></script>
+</body>
+</html>
